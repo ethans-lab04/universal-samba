@@ -1,9 +1,9 @@
-# Samba Lab – Ubuntu 25.10
+# Samba Lab – Ubuntu 24.04 LTS
 
-This repository contains the exact working configuration and commands I used to build a functional Samba server on Ubuntu 25.10.
+This repository contains the exact working configuration and commands I used to build a functional Samba server on Ubuntu 24.04 LTS.
 
 **VM Environment**
-- Ubuntu 25.10 (kernel 6.17)
+- Ubuntu 24.04 (kernel 6.17)
 - Hostname: testbed
 - IP: 192.168.0.114
 
